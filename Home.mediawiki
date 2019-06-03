@@ -1,0 +1,17 @@
+Bluebottle is a many-GPU-centric finite-difference incompressible Navier-Stokes flow solver coupled with the Physalis method for fully resolving spherical particles dispersed throughout the flow. It is a research code being developed by [http://ajsierakowski.org Adam Sierakowski] and Daniel Willen under the supervision of [https://en.wikipedia.org/wiki/Andrea_Prosperetti Prof. Andrea Prosperetti] at the [http://www.jhu.edu/ Johns Hopkins University].
+
+Bluebottle is capable of simulating particle-laden fluid flows in configurations ranging from particles in Stokes flow to flows at moderate Reynolds number. Since particles are fully resolved within the flow solver, Bluebottle accurately captures the physical behavior of these fluid flows at arbitrary particle volume fraction. Bluebottle has been used to investigate particle behavior in channel flows, shear flows, sedimentation, and other canonical situations with up to 1,000,000 particles in domains consisting of over 7-billion degrees of freedom on up to 216 GPUs.
+
+Constructed with the primary goal of bringing to bear the power inherent in today's GPU hardware on particle flow physics simulations, Bluebottle has been shown to operate up to 100-times faster than a legacy CPU implementation. The newest many-GPU implementation, Bluebottle-3.0, exhibits favorable strong and weak scaling.
+
+== Obtaining Bluebottle ==
+Bluebottle-3.0, the new many-GPU implementation, has been released under the Apache License Version 2.0. Download it via [https://github.com/groundcherry/bluebottle-3.0 Github].
+
+The original single-GPU version of Bluebottle is also available under the Apache License Version 2.0 at [https://github.com/groundcherry/bluebottle Github].
+
+== Publications ==
+* D.P. Willen, A.J. Sierakowski, G. Zhou, and A. Prosperetti, Contiuity waves in resolved-particle simulations of fluidized beds, Phys. Rev. Fluids 2 (2017) 114305, [http://dx.doi.org/10.1103/PhysRevFluids.2.114305 dx.doi.org/10.1103/PhysRevFluids.2.114305]
+* Y. Wang, A.J. Sierakowski, and A. Prosperetti, Fully resolved simulation of particulate flows with particles-fluid heat transfer, J. Comput. Phys. 350 (2017) 638-656, [http://dx.doi.org/10.1016/j.jcp.2017.07.044 dx.doi.org/10.1016/j.jcp.2017.07.044]
+* A.J. Sierakowski, GPU-centric resolved-particle disperse two-phase flow simulation using the Physalis method, Comput. Phys. Comm. 207 (2016) 24-34, [http://dx.doi.org/10.1016/j.cpc.2016.05.006 dx.doi.org/10.1016/j.cpc.2016.05.006]
+* A.J. Sierakowski, Numerical simulation of disperse particle flows on a graphics processing unit, Ph.D. thesis (2016), [https://ajsierakowski.files.wordpress.com/2016/05/dissertation.pdf Download]
+* A.J. Sierakowski and A. Prosperetti, Resolved-particle simulation by the Physalis method: Enhancements and new capabilities, J. Comput. Phys. 309 (2016) 164-184, [http://dx.doi.org/10.1016/j.jcp.2015.12.057 dx.doi.org/10.1016/j.jcp.2015.12.057]
