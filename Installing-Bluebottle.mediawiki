@@ -1,0 +1,38 @@
+== Install dependencies ==
+Bluebottle requires the following dependencies. It has been run successfully with the dependency versions noted, but will likely run with more recent versions.
+* [https://developer.nvidia.com/cuda-zone CUDA] v7.0
+* [http://www.open-mpi.org/ OpenMPI] v1.8.4
+* [http://cusplibrary.github.io/ CUSP] C++ Templated Sparse Matrix Library v0.5.1
+* [https://www.hdfgroup.org/HDF5/ HDF5] v1.8.15-patch1 & [http://cgns.github.io/ CGNS] v3.2.1
+
+== Install Bluebottle ==
+
+=== Get the source code ===
+
+The Bluebottle source code is hosted on [http://github.com/groundcherry/bluebottle-3.0 Github]. Clone the repository using
+<pre>
+git clone https://github.com/groundcherry/bluebottle.git
+</pre>
+
+=== Configure ===
+
+To tell Bluebottle where to find the required dependencies, edit the <tt>Makefile</tt>. Enter the full path to the installation location of each dependency (the path to the directory containing <tt>/include</tt> and <tt>/lib</tt> directories [except for CUSP: point to the directory containing <tt>cusp</tt>]) in the section entitled <tt>EDIT: DEPENDENCIES</tt>. Also, enter the path to your compiler binaries in the section entitled <tt>EDIT: COMPILERS</tt>.
+
+=== Compile ===
+
+From the base directory (the directory including the <tt>Makefile</tt>, compile Bluebottle using <code>make</code>. There are a few choices:
+* <code>make</code> --- Compile to run with verbose standard output.
+* <code>make batch</code> --- Compile to run with slightly less chatty output (for batch jobs).
+* <code>make clean</code> --- Delete the compiled object files and linked binary.
+When compiled, the binary will reside in the directory <tt>bluebottle/sim</tt>.
+
+== Run Bluebottle ==
+
+Launch Bluebottle from the command line by navigating to the <tt>bluebottle/sim</tt> directory and typing
+<pre>
+./bluebottle
+</pre>
+
+This will read the required input files in <tt>bluebottle/sim/input</tt> and write the requested output files to <tt>bluebottle/sim/output</tt>. Some useful runtime information will be written  to <tt>bluebottle/sim/record</tt>. There are a number of canonical input files distributed in the <tt>bluebottle/sim/input</tt> directory. To use one, simply rename it to <tt>flow.config</tt>.
+
+For more detailed information about the required input files, visit [[Configuration files|configuration files]].
