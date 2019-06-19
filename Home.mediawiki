@@ -10,6 +10,7 @@ Bluebottle-3.0, the new many-GPU implementation, has been released under the Apa
 The original single-GPU version of Bluebottle is also available under the Apache License Version 2.0 at [https://github.com/groundcherry/bluebottle Github].
 
 == Publications ==
+* Y. Wang, A.J. Sierakowski, A. Prosperetti, Rotational dynamics of a particle in a turbulent stream, Phys. Rev. Fluids 4 (2019), 064304, [http://dx.doi.org/10.1103/PhysRevFluids.4.064304 dx.doi.org/10.1103/PhysRevFluids.4.064304]
 * D.P. Willen, A. Prosperetti, Resolved simulations of sedimenting suspensions of spheres, Phys. Rev. Fluids 4 (2019) 014304, [http://dx.doi.org/10.1103/PhysRevFluids.4.014304 dx.doi.org/10.1103/PhysRevFluids.4.014304]
 * Y. Wang, A. Prosperetti, Heat transfer from an array of resolved particles in turbulent flow, Phys. Rev. Fluids 3 (2018) 084305, [http://doi.org/10.1103/PhysRevFluids.3.084305, doi.org/10.1103/PhysRevFluids.3.084305]
 * D.P. Willen, A.J. Sierakowski, G. Zhou, and A. Prosperetti, Contiuity waves in resolved-particle simulations of fluidized beds, Phys. Rev. Fluids 2 (2017) 114305, [http://dx.doi.org/10.1103/PhysRevFluids.2.114305 dx.doi.org/10.1103/PhysRevFluids.2.114305]
